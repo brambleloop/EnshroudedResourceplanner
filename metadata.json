@@ -1,0 +1,6 @@
+{
+  "name": "Enshrouded Resource & Crafting Flow Calculator",
+  "description": "Interactive node-based crafting flow calculator, workstation parallelism planner, and bottleneck analyzer for Enshrouded.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
